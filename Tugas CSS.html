@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan CSS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        
+        .card {
+            width: 80%;
+            border: 3px solid black;
+            border-radius: 30px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        
+        .blue-card {
+            background-color: #add8e6;
+        }
+
+        
+        .green-card {
+            background-color: #90ee90;
+            flex-direction: row-reverse; 
+        }
+
+        .image-box img {
+            width: 250px;
+            height: auto;
+            border: 1px solid #ccc;
+        }
+
+        .content h2 {
+            text-decoration: underline;
+            margin-top: 0;
+        }
+
+        .content p {
+            text-align: justify;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card blue-card">
+        <div class="image-box">
+            <img src="https://dinus.ac.id/wp-content/uploads/2023/08/IMG_7346-980x653.jpg" alt="Gambar Artikel">
+        </div>
+        <div class="content">
+            <h2><u>Artikel pertama</u></h2>
+            <p>
+                Peringati ulang tahun ke-78 Republik Indonesia, Universitas Dian Nuswantoro (Udinus) Semarang gelar upacara pengibaran bendera yang diikuti oleh para organisasi mahasiswa dan dosen. Lomba Tarik tambang antara aktivis dan tim kemahasiswaan Udinus turut menyemarakkan Hari Kemerdekaan Indonesia tahun ini.
+            </p>
+        </div>
+    </div>
+
+    <div class="card green-card">
+        <div class="image-box">
+            <img src="https://dinus.ac.id/wp-content/uploads/2026/04/FIK-UDINUS-Luncurkan-Gerakan-Buku-Gratis-Ber-ISBN-Perkuat-Kompetensi-Sarjana-Sistem-Informasi.jpeg" alt="Gambar Artikel">
+        </div>
+        <div class="content">
+            <h2><u>Artikel kedua</u></h2>
+            <p>
+                Fakultas Ilmu Komputer (FIK) Universitas Dian Nuswantoro (Udinus) meluncurkan enam buku akademik ber-ISBN Perpusnas yang dapat diakses gratis oleh seluruh mahasiswa. Inisiatif ini dilakukan oleh tim dosen Program Studi Sistem Informasi (Sistem Informasi) dengan menggandeng Penerbit RITECS.
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
